@@ -1,9 +1,9 @@
 {
-  "mvrv": 0.936,
-  "date": "2026-12-04",
+  "mvrv": 0.798,
+  "date": "2026-12-05",
   "source": "Estimativa Kraken calibrada",
-  "raw_vwap_mvrv": 0.6041,
+  "raw_vwap_mvrv": 0.5152,
   "calibration_used": 1.549,
   "calibration_origin": "padr\u00e3o (mar/2026)",
-  "updated": "2026-12-04T16:35:35Z"
+  "updated": "2026-12-05T16:44:43Z"
 }
